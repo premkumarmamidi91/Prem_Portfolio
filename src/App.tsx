@@ -37,9 +37,7 @@ const App: React.FC = () => {
         <div className="skills-container">
           {[
             "React.js",
-            "AngularJS",
             "TypeScript",
-            "JavaScript (ES6+)",
             "HTML5",
             "CSS3",
             "Bootstrap",
